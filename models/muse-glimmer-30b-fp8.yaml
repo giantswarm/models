@@ -8,6 +8,6 @@ metadata:
 spec:
   huggingFace:
     repository: RedHatAI/Muse-Glimmer-30B-FP8-block
-    revision: ada816a1a324aa9dfd6cb18b7fcb05106a1101a9
+    revision: 982206fc1cded1d2347d400c26149f51e9ab098e
   description: Muse Glimmer 30B (30B dense) as Red Hat AI's FP8 block quantization (compressed-tensors); 32.0 GiB, 2 safetensors shards, 32k context.
   license: Apache-2.0
