@@ -8,6 +8,6 @@ metadata:
 spec:
   huggingFace:
     repository: RedHatAI/Qwen3.5-9B-FP8-dynamic
-    revision: 790f0576d2d77dd5322aa0603a470bd9e3a3d1f6
+    revision: b7b02b9b0e128b5961be3226ce85d71cd52a94a7
   description: Qwen3.5-9B (9B dense) as Red Hat AI's FP8 dynamic quantization (compressed-tensors); 13.0 GiB, 2 safetensors files.
   license: Apache-2.0
