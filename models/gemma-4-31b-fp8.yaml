@@ -8,6 +8,6 @@ metadata:
 spec:
   huggingFace:
     repository: RedHatAI/gemma-4-31B-it-FP8-dynamic
-    revision: d4ab4f579dd3516f97d8a6a4c98d0653480bad15
+    revision: 260f2143947c491ee6c2885706df5564d80473b7
   description: Gemma 4 31B instruction-tuned as Red Hat AI's FP8 dynamic quantization (compressed-tensors); 31.0 GiB, 2 safetensors shards.
   license: Apache-2.0
