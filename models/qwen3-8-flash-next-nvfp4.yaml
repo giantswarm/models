@@ -9,7 +9,7 @@ metadata:
 spec:
   huggingFace:
     repository: local-inference-lab/Qwen3.8-Flash-Next-NVFP4
-    revision: 6c01ac378d22f6652c9f392c87700496eca8e5dc
+    revision: c7905098299b9db92f4fa6814759be6e609632f7
   description: Qwen3.8-Flash-Next (125B MoE, 6B active) as the quantization-aware-distilled NVFP4 repack with the n-gram table in NVFP4; 98.6 GiB, 36 safetensors shards.
   # The Qwen community licence; not an SPDX identifier.
   license: LicenseRef-Qwen
